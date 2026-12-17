@@ -21,3 +21,9 @@ Integrantes: Jose Vera, Manuel Suárez, Camilo Jaimes, Diego Mosquera
 
 * **¿Por qué ocurrió el conflicto?** Varios integrantes modificamos exactamente la misma línea (`Integrantes:`) del archivo `README.md` en ramas distintas de forma paralela, por lo que Git no podía decidir automáticamente qué versión conservar al fusionar hacia `main`.
 * **¿Cómo evitarlo?** Dividiendo el trabajo por archivos o componentes distintos para cada integrante, comunicando en el equipo qué archivo está editando cada uno y ejecutando `git pull origin main` con frecuencia antes de abrir un Pull Request.
+
+## Diseño
+
+Las pantallas de ReservaFESC (listado de aulas y formulario de reserva) están diseñadas en Figma:
+
+[Ver el diseño en Figma](https://www.figma.com/design/GjPFLiwoUqB9MzCcZE4Aep/Sin-t%C3%ADtulo?node-id=0-1&t=IPUkOR3oeDKORMkr-1)
