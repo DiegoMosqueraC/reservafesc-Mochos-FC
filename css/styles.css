@@ -123,38 +123,38 @@ footer p {
 }
 
 /* ===== 4. Formulario ===== */
-form {
+
+.formulario {
   background-color: var(--color-blanco);
   border: 1px solid var(--color-borde);
-  border-radius: var(--radio);
-  padding: var(--espacio);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
   max-width: 500px;
 }
 
-label {
+.formulario label {
   display: block;
   font-weight: bold;
   margin-bottom: 0.3rem;
 }
 
-input,
-select,
-textarea {
+.formulario input,
+.formulario select {
   width: 100%;
   padding: 0.5rem;
   margin-bottom: var(--espacio);
-  border: 1px solid var(--color-borde);
+  border: 1px solid var(--color-borde-campo, #7D8590);
   border-radius: 4px;
   font-size: 1rem;
   font-family: inherit;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
+.formulario input:focus,
+.formulario select:focus {
   outline: 2px solid var(--color-primario);
   border-color: var(--color-primario);
 }
+
 
 /* ===== 5. Responsive ===== */
 @media (min-width: 768px) {
