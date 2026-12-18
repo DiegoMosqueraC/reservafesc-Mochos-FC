@@ -1,0 +1,187 @@
+/* ===== 1. Base y variables ===== */
+:root {
+  --color-primario: #b00020;
+  --color-primario-oscuro: #8a0019;
+  --color-fondo: #f5f5f5;
+  --color-texto: #222222;
+  --color-borde: #cccccc;
+  --color-blanco: #ffffff;
+  --color-suave: #666666;
+  --espacio: 1rem;
+  --radio: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+}
+
+main {
+  padding: var(--espacio);
+}
+
+h1 {
+  color: var(--color-primario);
+  margin: var(--espacio) 0 calc(var(--espacio) / 2);
+}
+
+h2 {
+  margin: calc(var(--espacio) * 0.5) 0 0;
+}
+
+/* ===== 2. Encabezado y menú ===== */
+header {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: var(--espacio);
+}
+
+.marca {
+  margin: 0 0 calc(var(--espacio) / 2);
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--espacio) * 1.5);
+}
+
+nav a {
+  color: var(--color-blanco);
+  text-decoration: underline;
+}
+
+nav a:hover {
+  opacity: 0.85;
+}
+
+/* ===== 3. Tarjetas de aulas ===== */
+main section {
+  display: grid;
+  grid-template-columns: 1fr; /* celular: una sola columna */
+  gap: var(--espacio);
+}
+
+/* El título "Listado de aulas" ocupa todo el ancho */
+main section h2 {
+  grid-column: 1 / -1;
+}
+
+article {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: var(--espacio);
+}
+
+article h3 {
+  margin: 0 0 var(--espacio);
+  font-size: 1.1rem;
+}
+
+article p {
+  margin: 0 0 var(--espacio);
+}
+
+/* Enlace "Reservar" con aspecto de botón */
+article a,
+button {
+  display: inline-block;
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  border-radius: 4px;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+article a:hover,
+button:hover {
+  background-color: var(--color-primario-oscuro);
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  color: var(--color-suave);
+  font-size: 0.9rem;
+  padding: calc(var(--espacio) * 2) var(--espacio);
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ===== 4. Formulario ===== */
+form {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: var(--espacio);
+  max-width: 500px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: var(--espacio);
+  border: 1px solid var(--color-borde);
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+/* ===== 5. Responsive ===== */
+@media (min-width: 768px) {
+  /* Encabezado en una sola fila: marca a la izquierda, menú a la derecha */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--espacio) calc(var(--espacio) * 2);
+  }
+
+  .marca {
+    margin: 0;
+  }
+
+  /* Contenido centrado con ancho máximo */
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: calc(var(--espacio) * 2);
+  }
+
+  /* Tres tarjetas por fila */
+  main section {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
