@@ -65,51 +65,48 @@ nav a {
 nav a:hover {
   opacity: 0.85;
 }
-
 /* ===== 3. Tarjetas de aulas ===== */
-main section {
+.aulas {
   display: grid;
   grid-template-columns: 1fr; /* celular: una sola columna */
   gap: var(--espacio);
 }
 
-/* El título "Listado de aulas" ocupa todo el ancho */
-main section h2 {
-  grid-column: 1 / -1;
-}
-
-article {
+.tarjeta {
   background-color: var(--color-blanco);
   border: 1px solid var(--color-borde);
-  border-radius: var(--radio);
-  padding: var(--espacio);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
 }
 
-article h3 {
+.tarjeta h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.375rem;
+  line-height: 1.75rem;
+}
+
+.tarjeta p {
   margin: 0 0 var(--espacio);
-  font-size: 1.1rem;
+  color: var(--color-suave);
 }
 
-article p {
-  margin: 0 0 var(--espacio);
-}
-
-/* Enlace "Reservar" con aspecto de botón */
-article a,
-button {
-  display: inline-block;
+/* Enlace "Reservar" y botón de envío con aspecto de botón */
+.boton {
+  display: block;
+  width: 100%;
+  text-align: center;
   background-color: var(--color-primario);
   color: var(--color-blanco);
   border: none;
-  border-radius: 4px;
-  padding: 0.6rem 0.8rem;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
   font-size: 1rem;
+  line-height: 1.5rem;
   text-decoration: none;
   cursor: pointer;
 }
 
-article a:hover,
-button:hover {
+.boton:hover {
   background-color: var(--color-primario-oscuro);
 }
 
