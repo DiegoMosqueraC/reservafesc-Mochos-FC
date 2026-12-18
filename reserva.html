@@ -6,6 +6,8 @@
         <link rel="stylesheet" href="css/styles.css">
         <title>ReservaFESC</title>
     <p class="marca">ReservaFESC</p>
+        <script src="js/datos.js" defer></script>
+        <script src="js/reserva.js" defer></script>
     </head>
     <body>
         <header>
@@ -33,7 +35,10 @@
                     <option value="tarde">Tarde (12:00 m. a 6:00 p. m.)</option>
                     <option value="noche">Noche (6:00 p. m. a 10:00 p. m.)</option>
                 </select>
+                <label for="personas">Personas:</label>
+                <input type="number" id="personas" name="personas" min="1" required>
                 <button type="submit">Reservar</button>
+                <p id="mensaje" role="status"></p>
             </form>
         </main>
         <footer>

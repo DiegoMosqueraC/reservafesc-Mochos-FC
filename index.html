@@ -6,6 +6,9 @@
   <link rel="stylesheet" href="css/styles.css">
   <title>ReservaFESC</title>
   <p class="marca">ReservaFESC</p>
+  <script src="js/datos.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/filtro.js" defer></script>
 </head>
 <body>
   <header>
@@ -21,23 +24,10 @@
     <p>Seleccione un aula para reservar.</p>
     <section>
       <h2>Listado de aulas</h2>
-      <div class="aulas">
-        <article class="tarjeta">
-          <h3>Aula A103</h3>
-          <p>Capacidad: 30 puestos</p>
-          <a href="reserva.html" class="boton">Reservar</a>
-        </article>
-        <article class="tarjeta">
-          <h3>Aula B201</h3>
-          <p>Capacidad: 20 puestos</p>
-          <a href="reserva.html" class="boton">Reservar</a>
-        </article>
-        <article class="tarjeta">
-          <h3>Aula C305</h3>
-          <p>Capacidad: 45 puestos</p>
-          <a href="reserva.html" class="boton">Reservar</a>
-        </article>
-      </div>
+      <label for="buscador">Buscar aula:</label>
+      <input type="search" id="buscador" name="buscador" placeholder="Ej: A103">
+      <p id="mensaje-lista" role="status"></p>
+      <div class="aulas" id="lista-aulas"></div>
     </section>
   </main>
   <footer>
