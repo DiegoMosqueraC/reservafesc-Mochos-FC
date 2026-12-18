@@ -175,22 +175,28 @@ footer p {
   border-color: var(--color-primario);
 }
 
-
 /* ===== 5. Responsive ===== */
+/* Separación entre el título del listado y las tarjetas */
+.aulas {
+  margin-top: var(--espacio);
+}
+
 @media (min-width: 768px) {
+  /* El encabezado queda alineado con el contenido en pantallas anchas */
   header {
-    padding: var(--espacio) calc(var(--espacio) * 2);
+    padding: var(--espacio) max(2rem, calc((100% - 75rem) / 2));
   }
 
-  /* Contenido centrado con ancho máximo */
+  /* Contenido centrado: 75rem (1200 px) más el espacio de los lados */
   main {
-    max-width: 960px;
+    max-width: 79rem;
     margin: 0 auto;
-    padding: calc(var(--espacio) * 2);
+    padding: 2rem;
   }
 
-  /* Tres tarjetas por fila */
-  main section {
-    grid-template-columns: repeat(3, 1fr);
+  /* Tantas tarjetas por fila como quepan, de mínimo 15rem (240 px) */
+  .aulas {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.5rem;
   }
 }
