@@ -27,3 +27,7 @@ Integrantes: Jose Vera, Manuel Suárez, Camilo Jaimes, Diego Mosquera
 Las pantallas de ReservaFESC (listado de aulas y formulario de reserva) están diseñadas en Figma:
 
 [Ver el diseño en Figma](https://www.figma.com/design/GjPFLiwoUqB9MzCcZE4Aep/Sin-t%C3%ADtulo?node-id=0-1&t=IPUkOR3oeDKORMkr-1)
+
+## Sitio publicado
+
+Sitio publicado: <https://diegomosquerac.github.io/reservafesc-Mochos-FC/>
